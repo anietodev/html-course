@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Flexbox Practice</title>
+    <style>
+      div {
+        font-family: Arial;
+        font-size: 14px;
+        color: white;
+      }
+
+      .header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 16px;
+        padding-right: 16px;
+        background-color: blueviolet;
+      }
+
+      .home-link {
+        font-weight: bold;
+      }
+
+      .search-bar {
+        width: 60%;
+        max-width: 400px;
+        font-size: 12px;
+        height: 22px;
+        padding-left: 10px;
+        border-radius: 10px;
+        border: none;
+      }
+
+      .download-button {
+        color: white;
+        background-color: blueviolet;
+        border-style: solid;
+        border-color: white;
+        border-width: 1px;
+        border-radius: 4px;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        padding-left: 8px;
+        padding-right: 8px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="header">
+      <div class="home-link">Home</div>
+      <input class="search-bar" type="text" placeholder="Search">
+      <button class="download-button">Download</button>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+.profile-img {
+  border: none;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+p {
+  font-family: Arial;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.profile-name {
+  font-size: 14px;
+  font-weight: bold;
+  padding-left: 8px;
+  margin-top: 3px;
+  margin-bottom: 3px;
+}
+
+.profile-friends {
+  font-size: 10px;
+  color: grey;
+  padding-left: 8px;
+  margin-bottom: 8px;
+}
+
+.friend-button {
+  background-color: rgb(77, 148, 255);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 11px;
+  cursor: pointer;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  margin-left: 8px;
+}
+
+.profile-container {
+  box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.1);
+  padding-bottom: 8px;
+  margin-left: 8px;
+  display: inline-block;
+}

@@ -1,0 +1,83 @@
+.profile-img-div {
+  width: 100%;
+  height: 130px;
+}
+
+.profile-img {
+  border: none;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+p {
+  font-family: Arial;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.profile-name {
+  font-size: 14px;
+  font-weight: bold;
+  padding-left: 8px;
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+
+.friends-div {
+  height: 12%;
+  margin-bottom: 6px;
+  margin-left: 8px;
+}
+
+.friend-profile-img-div {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.friend-profile-img {
+  border: none;
+  border-radius: 30px;
+  width: 20px;
+  height: 20px;
+  object-fit: cover;
+}
+
+.profile-friends-div {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.profile-friends {
+  font-size: 10px;
+  color: grey;
+  margin-bottom: 8px;
+}
+
+.button-div {
+  height: 20%;
+  text-align: center;
+}
+
+.friend-button {
+  background-color: rgb(77, 148, 255);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 11px;
+  cursor: pointer;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  vertical-align: middle;
+}
+
+.profile-container {
+  box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.1);
+  padding-bottom: 8px;
+  margin-left: 8px;
+  width: 120px;
+  height: 220px;
+  display: inline-block;
+}
